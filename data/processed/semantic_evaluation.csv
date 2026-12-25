@@ -1,0 +1,5 @@
+query,language,retrieved_count,judged_retrieved_count,relevant_count,relevant_retrieved_count,precision,recall,f1_score,judged_precision@5
+Artificial Intelligence,English,5,5,1,1,0.2,1.0,0.33333333333333337,0.2
+Machine Learning,English,5,5,2,2,0.4,1.0,0.5714285714285715,0.4
+التعلم الآلي,Arabic,5,5,1,1,0.2,1.0,0.33333333333333337,0.2
+الذكاء الاصطناعي,Arabic,5,5,0,0,0.0,,,0.0

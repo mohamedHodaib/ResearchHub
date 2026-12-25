@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Testing and Cache
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+.streamlit/cache/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Original cloned dataset repository (not required to run ResearchHub)
+arabs-dataset/
+
+# AI Agent local configuration
+.agents/
+.claude/
